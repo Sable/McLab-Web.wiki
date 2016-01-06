@@ -1,3 +1,5 @@
+#### Setup
+
 These instructions should work for Linux / OS X. If you're using windows you'll have to make appropriate adaptations.
 
 First clone the repository. **IMPORTANT:** The repository contains the ace-build repository as a submodule, so you must clone with the recursive flag.
@@ -53,5 +55,11 @@ Wait for a message like `5580706 bytes written to static/bundle.js (7.40 seconds
 
 Django should tell you where it is serving your site (most likely at localhost:8000). Open a browser and go to that address - you should see mclab web running. 
 
+#### Testing everything works
+
+Go to through [the testplans.](https://github.com/Sable/McLab-Web/blob/master/testplans.md)
+
 #### Trobleshooting
 If the site does not work as expected, you have two logs to help you understand what went wrong - the django logs for any server side trouble (they will be displayed in the same terminal where you started the server.), and the js logs for client side trouble (open up chrome developer console).
+
+
