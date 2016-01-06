@@ -16,3 +16,5 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 
 #### Getting help 
+
+Use the [issue tracker](https://github.com/Sable/McLab-Web/issues) to discuss bugs / feature proposals. For more informal questions, ask on the [gitter chat](https://gitter.im/Sable/McLab-Web) and mention one of the contributors (this is preferable to email.) 
