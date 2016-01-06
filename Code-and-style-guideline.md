@@ -1,0 +1,2 @@
+- McLab Web is written in ES6 syntax. [This](https://github.com/elierotenberg/coding-styles/blob/master/es6.md) is a good ES6 style guide.
+- Use `consts` 
