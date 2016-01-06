@@ -57,4 +57,4 @@ On the server side, you will handle this request by implementing a view function
 
 If you want a new side panel, you should define a unique key for that panel in [SidePanelKeys.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/SidePanelKeys.js). Then define an `OPEN_PANEL` action for your panel in [AT.js](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/constants/AT.js#L42), and add a case in [ActiveSidePanelStore.js](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/stores/ActiveSidePanelStore.js#L24) for that open action.
 
-Define a new container and a view component for the panel. The view component should return a `SidePanelBase` component. For an example see [KindAnalysisPanel](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/KindAnalysisPanel.react.js#L114)
+Define a new container and a view component for the panel. The view component should return a `SidePanelBase` component. For an example see [KindAnalysisPanel](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/KindAnalysisPanel.react.js#L114),
