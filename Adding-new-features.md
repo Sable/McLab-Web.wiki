@@ -22,4 +22,4 @@ The permissible values of `action` are predefined in [js/constants/AT.js](https:
 
 So it looks like we are firing an action that adds a new line to the Terminal. How do we know what the format of the data object should be? A quick code search for `AT.TERMINAL.ADD_NEW_LINE` reveals that the only store that consumes this action is [TerminalBufferStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/TerminalBufferStore.js), and by reading the code of the `__onDispatch` method or looking at the comment, we discover that the data object needs to have a `newLine` attribute, which is exactly what we have done up there. 
 
-_Aside: The root 
+When developing new features, you may find it convenient to have to ability to fire specific actions with the `debug_dispatcher`. 
