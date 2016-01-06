@@ -15,7 +15,7 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 [This page](React-Flux-Intro) links to primers on React/Flux.
 
-[This page](add-new-feature) will walk you through developing a silly new feature for McLab Web. Good way to get familiar with the code.
+[See here](Tutorials) for a series of mini tutorials that should help you get familiar with the code faster.
 
 For some general comments and style guideline, see [here](Code-and-style-guideline).
 
