@@ -14,3 +14,8 @@ Here are some rough style guidelines we have tried to follow:
 - [These flux guidelines](https://facebook.github.io/flux/docs/flux-utils.html#best-practices) are very important. The most important part is that only Container React components should listen to store changes, and other React components (called view components) should be passed data using props.
 
 - React components can be declared using a few different syntaxes. The recommended way to define them in McLab Web is using the [ES6 class syntax](https://facebook.github.io/react/docs/reusable-components.html#es6-classes). Simple components can be defined using the [stateless function](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions) syntax. There is no good reason to use the `React.createClass` syntax. 
+
+
+***
+
+It is worth reiterating that these guidelines are not absolute. Deviate when it makes sense. 
