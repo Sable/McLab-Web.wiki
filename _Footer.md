@@ -1,1 +1,1 @@
-Found a problem in the wiki? Is it out of sync with the current code? Broken link? Feel free to make an edit if you know how to fix it, otherwise open an issue :)
+Found a problem in the wiki? Is it out of sync with the current code? Broken link? Typo? Feel free to make an edit if you know how to fix it, otherwise open an issue :)
