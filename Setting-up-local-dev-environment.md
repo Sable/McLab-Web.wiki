@@ -57,7 +57,7 @@ Django should tell you where it is serving your site (most likely at localhost:8
 
 #### Testing everything works
 
-Go to through [the testplans.](https://github.com/Sable/McLab-Web/blob/master/testplans.md)
+Go through [the testplans.](https://github.com/Sable/McLab-Web/blob/master/testplans.md)
 
 #### Trobleshooting
 If the site does not work as expected, you have two logs to help you understand what went wrong - the django logs for any server side trouble (they will be displayed in the same terminal where you started the server.), and the js logs for client side trouble (open up chrome developer console).
