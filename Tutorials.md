@@ -1,6 +1,0 @@
-- [Making your first code change](Making-your-first-code-change)
-- [Dispatcher and Actions](Dispatcher-and-Actions)
-- [Listening to store changes](sdfsafd)
-- [Adding a new store](sfdsf)
-- [Adding a side panel](Sdfwerwer)
-- [Talking to server](sdfsdfsdfsf)
