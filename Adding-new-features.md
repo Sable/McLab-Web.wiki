@@ -26,7 +26,7 @@ When developing new features, you may find it convenient to have to ability to f
 
 #### Feeding actions to stores
 
-The primary consumer of all these actions are different stores. Stores hold pieces of application state. For example, [ActiveSidePanelStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/ActiveSidePanelStore.js) holds the information about which side panel is currently open; [FortranCompileConfigStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/FortranCompileConfigStore.js] stores the configuration for Fortran compilation. 
+The primary consumer of all these actions are different stores. Stores hold pieces of application state. For example, [ActiveSidePanelStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/ActiveSidePanelStore.js) holds the information about which side panel is currently open; [FortranCompileConfigStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/FortranCompileConfigStore.js) stores the configuration for Fortran compilation. 
 
 Adding a new feature may require adding several new stores. Stores have no setter methods - you implement an `__onDispatch` method that is invoked whenever any action is fired, and the store state can only be updated inside this method. You create as many getter methods as you need. 
 
@@ -48,5 +48,5 @@ The non-container React components (aka View components) take the passed down pr
 #### Talking to the server
 [Here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/actions/KindAnalysisActions.js#L50) is an example of how McLabWeb communicates with the server to get Kind Analysis results. AJAX communication code is all over the place in the current code base, but for new code we encourage you to put them in an Actions file. 
 
-On the server side, you will handle this request by implementing a view function in [views.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mcserver/views.py) and adding a url route in (https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mlweb/urls.py).
+On the server side, you will handle this request by implementing a view function in [views.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mcserver/views.py) and adding a url route in [urls.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mlweb/urls.py).
 
