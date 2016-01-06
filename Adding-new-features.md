@@ -10,7 +10,7 @@ Go to [TopNav.react.js](https://github.com/Sable/McLab-Web/blob/master/js/TopNav
 
 #### Fun with dispatcher
 
-The dispatcher is exported as a global object [here](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/app.js#L13) for your amusement. Open up a JS console and execute this, and see wonders happen:
+The dispatcher is assigned to a global variable [here](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/app.js#L13) for your amusement. Open up a JS console and execute this, and see wonders happen:
 
 ```javascript
 debug_dispatcher.dispatch({action: debug_AT.TERMINAL.ADD_NEW_LINE, data: { newLine: 'Do I think? Do I exist?' }})
@@ -18,7 +18,7 @@ debug_dispatcher.dispatch({action: debug_AT.TERMINAL.ADD_NEW_LINE, data: { newLi
 
 Let's deconstruct this. The dispatcher API can be found [here](https://facebook.github.io/flux/docs/dispatcher.html). Most of the time, the only method you'll be interested in is `dispatch`. It takes in a `payload`, which by convention in McLab Web is a JS object with two properties - `action` (mandatory) and `data` (optional).
 
-The permissible values of `action` are predefined in [js/constants/AT.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/AT.js) (fun fact: `AT` was meant to stand for `ActionType`). 
+The permissible values of `action` are predefined in [js/constants/AT.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/AT.js). We export the whole `AT` module as `debug_AT` [here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/app.js#L16), which is why in the code snippet up there we say `debug_AT` instead of just `AT`. 
 
 
 
