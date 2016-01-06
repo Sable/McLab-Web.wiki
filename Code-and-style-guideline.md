@@ -16,12 +16,12 @@ Here are some rough style guidelines we have tried to follow:
 
 - React components can be declared using a few different syntaxes. The recommended way to define them in McLab Web is using the [ES6 class syntax](https://facebook.github.io/react/docs/reusable-components.html#es6-classes). Simple components can be defined using the [stateless function](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions) syntax. There is no good reason to use the `React.createClass` syntax. 
 
-- Stores should go into the `js/stores` directory. Constants should go into the `js/constants` directory. If you decide to separate out actions, they should go into `js/actions` directory. React components are all in the root `js/` directory - it probably makes sense make a `js/react` directory but @deepanjanroy was too lazy. 
+- Stores should go into the `js/stores` directory. Constants should go into the `js/constants` directory. If you decide to separate out actions, they should go into `js/actions` directory. React components are all in the root `js/` directory - it probably makes sense make a `js/react` directory but Deep was too lazy. 
 
 #### Developing new features / fixing bugs
 
 - When you develop a new feature / fix a bug, add a section to [the testplan](https://github.com/Sable/McLab-Web/blob/master/testplans.md) describing how someone would test your feature.
-- If testing your features requires any file, add it to the repository. Try not to have tests like "Upload a valid matlab file and do this and that". No I don't have a valid matlab file - give me the file you tested with. 
+- If testing your features requires any file, add it to the repository. Do **not** write tests like "Upload a valid matlab file and do this and that". No I don't have a valid matlab file - give me the file you tested with. 
 - If you decide to write automated tests, add instructions about how to run the tests in the test plan and clearly describe what it is testing. 
 
 
