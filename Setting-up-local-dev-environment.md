@@ -1,6 +1,6 @@
-(These instructions should work for Linux / OS X. If you're using windows you'll have to make appropriate adaptations.)
+These instructions should work for Linux / OS X. If you're using windows you'll have to make appropriate adaptations.
 
-First clone the repository. _IMPORTANT:_ The repository contains the ace-build repository as a submodule, so you must clone with the recursive flag.
+First clone the repository. **IMPORTANT:** The repository contains the ace-build repository as a submodule, so you must clone with the recursive flag.
 
     git clone --recursive https://github.com/deepanjanroy/mclab-web.git
 
