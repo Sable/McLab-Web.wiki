@@ -43,10 +43,16 @@ When you create a container, name it `somethingSomethingContainer` so that it's 
 
 #### Other React components components
 
-The non-container React components (aka View components) take the passed down props and finally render some HTML (or maybe not - there can be a pretty long chain of React components.) For example, the [FileExplorer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorer.react.js) gets its props from [FileExplorerContainer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorerContainer.react.js), and then rendered a bunch of HTML along with other React components like `FileTile` and `FolderTile`.
+The non-container React components (aka **View components**) take the passed down props and finally render some HTML (or maybe not - there can be a pretty long chain of React components.) For example, the [FileExplorer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorer.react.js) gets its props from [FileExplorerContainer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorerContainer.react.js), and then rendered a bunch of HTML along with other React components like `FileTile` and `FolderTile`.
 
 #### Talking to the server
+
 [Here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/actions/KindAnalysisActions.js#L50) is an example of how McLabWeb communicates with the server to get Kind Analysis results. AJAX communication code is all over the place in the current code base, but for new code we encourage you to put them in an Actions file. 
 
 On the server side, you will handle this request by implementing a view function in [views.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mcserver/views.py) and adding a url route in [urls.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mlweb/urls.py).
 
+#### Note on side panels
+
+If you want a new side panel, you should define a unique key for that panel in [SidePanelKeys.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/SidePanelKeys.js). Then define an `OPEN_PANEL` action for your panel in [AT.js](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/constants/AT.js#L42), and add a case in [ActiveSidePanelStore.js](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/stores/ActiveSidePanelStore.js#L24) for that open action.
+
+Define a new container and a view component for the panel. The view component should return a `SidePanelBase` component. For an example see [KindAnalysisPanel](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/KindAnalysisPanel.react.js#L114)
