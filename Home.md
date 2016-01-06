@@ -13,9 +13,9 @@ Deepanjan's COMP 400 report and slide deck should give you a decent overview:
 
 Follow [these instructions](Setting-up-local-dev-environment) to set up your own dev environment.
 
-[This page](React-Flux-Intro) links to primers on React/Flux.
+[[React-Flux-Intro]] links to primers on React/Flux.
 
-[See here](Tutorials) for a series of mini tutorials that should help you get familiar with the code faster.
+[[Adding-new-features]] briefly documents what you need to do add new features, and is a good place to start to make yourself familiar with the codebase.
 
 For some general comments and style guideline, see [here](Code-and-style-guideline).
 
