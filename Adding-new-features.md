@@ -4,6 +4,22 @@ Currently, McLab Web does two things - Kind Analysis and Compilation to Fortran.
 
 Go to [TopNav.react.js](https://github.com/Sable/McLab-Web/blob/master/js/TopNav.react.js#L23) and add another button.
 
-#### "What does this button do"
+#### What does this button do
 
 (Almost) everything in McLab Web happens through firing of actions. Sometimes clicking the big blue buttons only fires a single action ([as seen here in the fortran button](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/TopNav.react.js#L33)); sometimes clicking the button does more than that (as is done in kind analysis: see [here](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/TopNav.react.js#L33) and then [here](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/actions/KindAnalysisActions.js#L37)). When clicking a button does lots of things, it is nicer to put all the mess into a separate `Actions` file in [js/actions](https://github.com/Sable/McLab-Web/tree/master/js/actions).
+
+#### Fun with dispatcher
+
+The dispatcher is exported as a global object [here](https://github.com/Sable/McLab-Web/blob/3c82d34b30e68518b6b1ded1ee5610c0df8ab363/js/app.js#L13) for your amusement. Open up a JS console and execute this, and see wonders happen:
+
+```javascript
+debug_dispatcher.dispatch({action: debug_AT.TERMINAL.ADD_NEW_LINE, data: { newLine: 'Do I think? Do I exist?' }})
+```
+
+Let's deconstruct this. The dispatcher API can be found [here](https://facebook.github.io/flux/docs/dispatcher.html). Most of the time, the only method you'll be interested in is `dispatch`. It takes in a `payload`, which by convention in McLab Web is a JS object with two properties - `action` (mandatory) and `data` (optional).
+
+The permissible values of `action` are predefined in [js/constants/AT.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/AT.js) (fun fact: `AT` was meant to stand for `ActionType`). 
+
+
+
+_Aside: The root 
