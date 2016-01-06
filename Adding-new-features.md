@@ -1,3 +1,5 @@
+_[This page assumes you're not a total noob at React/Flux. If this assumption is not sound, you should probably see [[React-Flux-Intro]]]_
+
 Currently, McLab Web does two things - Kind Analysis and Compilation to Fortran. You do them by clicking the big blue buttons at the top. If you want to make McLab Web do more things, the easiest way to start is by adding another big blue button. (Someday we will run out of space up there - that will be a very good day.)
 
 #### How to add another big blue button 
