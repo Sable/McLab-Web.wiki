@@ -17,7 +17,7 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 [This page](add-new-feature) will walk you through developing a silly new feature for McLab Web. Good way to get familiar with the code.
 
-For some general comments and style guideline, see [here](code-guideline).
+For some general comments and style guideline, see [here](Code-and-style-guideline).
 
 #### Getting help 
 
