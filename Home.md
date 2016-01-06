@@ -4,6 +4,6 @@ Welcome to the McLab-Web wiki!
 
 Deepanjan's COMP 400 report and slide deck should give you a decent overview:
 
-[Deepanjan's COMP 400 report](deepanjan_report.pdf)
+[COMP 400 report - Deepanjan](deepanjan_report.pdf)
 
-[Deepanjan's COMP 400 final presentation slide deck] (../deepanjan_slides.pdf)
+[COMP 400 final presentation slide deck - Deepanjan] (deepanjan_slides.pdf)
