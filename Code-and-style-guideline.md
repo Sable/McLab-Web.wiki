@@ -21,7 +21,7 @@ Here are some rough style guidelines we have tried to follow:
 #### Developing new features / fixing bugs
 
 - When you develop a new feature / fix a bug, add a section to [the testplan](https://github.com/Sable/McLab-Web/blob/master/testplans.md) describing how someone would test your feature.
-- If testing your features require any file, add it to the repository. Try not to have tests like "Upload a valid matlab file and do this and that". No I don't have a valid matlab file - give me the file you tested with. 
+- If testing your features requires any file, add it to the repository. Try not to have tests like "Upload a valid matlab file and do this and that". No I don't have a valid matlab file - give me the file you tested with. 
 - If you decide to write automated tests, add instructions about how to run the tests in the test plan and clearly describe what it is testing. 
 
 
