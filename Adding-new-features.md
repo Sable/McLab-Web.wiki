@@ -30,4 +30,10 @@ The primary consumer of all these actions are different stores. Stores hold piec
 
 Adding a new feature may require adding several new stores. Stores have no setter methods - you implement an `__onDispatch` method that is invoked whenever any action is fired, and the store state can only be updated inside this method. You create as many getter methods as you need. 
 
-Use [flux-utils](https://facebook.github.io/flux/docs/flux-utils.html) to create stores. [Store](https://facebook.github.io/flux/docs/flux-utils.html#store) is the base store class, and `ReduceStore` and `MapStores` are convenient subclasses for specific use cases. See [js/stores](https://github.com/Sable/McLab-Web/tree/master/js/stores) for the full diversity of stores currently implemented in McLab Web.
+Use [flux-utils](https://facebook.github.io/flux/docs/flux-utils.html) to create stores. [Store](https://facebook.github.io/flux/docs/flux-utils.html#store) is the base store class, and `ReduceStore` and `MapStore` are convenient subclasses for specific use cases. See [js/stores](https://github.com/Sable/McLab-Web/tree/master/js/stores) for the full diversity of stores currently implemented in McLab Web.
+
+#### Containers read data from stores
+
+Containers (aka FluxContainers) (aka React Containers) are the only React components that talk to stores. [CodeContainer](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/CodeContainer.react.js) is a good example of a container. A container has a `getStores` method that should return a list of stores it subscribes to.  Any time any of these subscribed stores [emit a change](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/stores/OpenFileStore.js#L18), the `calculateState` method of the container gets called. This method gathers all the data from the stores, and returns an object that is [set as the state](https://github.com/facebook/flux/blob/a3399a31a272b6a9baa6ee509c7eae67bd2af005/src/FluxContainer.js#L81) of the React component. Calling `setState` on React components lead to a rerender, so the `render` method of the container is called.
+
+Typically the render method of containers contain minimal logic - most of the complicated logic is deferred to descendent React components. Containers pass data to its children exclusively through props. 
