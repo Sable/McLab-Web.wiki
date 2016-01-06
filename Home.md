@@ -25,4 +25,4 @@ Use the [issue tracker](https://github.com/Sable/McLab-Web/issues) to discuss bu
 
 #### Updating the wiki
 
-For most updates, using the edit button should be enough. If you want to update file/image attachments (e.g. if you want to change the pdf document of the report) you will have to clone the wiki locally (github wikis are also git repositories) and make the changes there. 
+For most updates, using the `Edit` button should be enough. If you want to update file/image attachments (e.g. if you want to change the pdf document of the report) you will have to clone the wiki locally (github wikis are also git repositories) and make the changes there. 
