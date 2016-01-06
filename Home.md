@@ -13,7 +13,7 @@ Deepanjan's COMP 400 report and slide deck should give you a decent overview:
 
 Follow [these instructions](Setting-up-local-dev-environment) to set up your own dev environment.
 
-[This page](how-to-react-flux) links to primers on react/flux and talks about debugging tools.
+[This page](React-Flux-Intro) links to primers on react/flux and talks about debugging tools.
 
 [This page](add-new-feature) will walk you through developing a silly new feature for McLab Web. Good way to get familiar with the code.
 
