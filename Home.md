@@ -17,7 +17,7 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 [[Adding-new-features]] briefly documents what you need to do add new features, and is a good place to start to make yourself familiar with the codebase.
 
-For some general comments and style guideline, see [here](Code-and-style-guideline).
+[[Code-and-style-guideline]] provides some general comments and style guideline.
 
 #### Getting help 
 
