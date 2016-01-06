@@ -1,3 +1,7 @@
 If you are an absolute beginner to React/Flux, read the React and Flux section of [Deepanjan's comp400 report](deepanjan_report.pdf) for a five-minute overview. Then go to the [React docs](https://facebook.github.io/react/docs) and work through a beginner tutorial (or alternatively, google around and find a better tutorial.) The React website contains lots of great articles (such as [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html)), but you should start reading about Flux as soon as possible before you go down the React rabbit hole. 
 
 The resources on the [official Flux site](https://facebook.github.io/flux/) are great. There are two videos on the site ([Unveiling Flux at F8](https://www.youtube.com/watch?list=PLb0IAmt7-GS188xDYE-u1ShQmFFGbrk0v&time_continue=621&v=nYkdrAPrdcw) and the awesome [facebook chat tutorial](https://facebook.github.io/flux/docs/chat.html#content)) - you're highly encouraged to watch these to get a firm understanding of how Flux works and why it is necessary. In McLab Web, we have quite strictly followed the Flux best practices mentioned [here](https://facebook.github.io/flux/docs/flux-utils.html#best-practices). Keep these in mind as you're reading the code or adding new code: Especially strive to write react components that only take in data through props (and not state), unless the components are containers.
+
+#### Dev tools 
+
+You should install [React developer tools](https://github.com/facebook/react-devtools).
