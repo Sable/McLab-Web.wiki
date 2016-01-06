@@ -18,8 +18,16 @@ debug_dispatcher.dispatch({action: debug_AT.TERMINAL.ADD_NEW_LINE, data: { newLi
 
 Let's deconstruct this. The dispatcher API can be found [here](https://facebook.github.io/flux/docs/dispatcher.html). Most of the time, the only method you'll be interested in is `dispatch`. It takes in a `payload`, which by convention in McLab Web is a JS object with two properties - `action` (mandatory) and `data` (optional).
 
-The permissible values of `action` are predefined in [js/constants/AT.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/AT.js) (you will have to add new action types here if you're developing new features). We export the whole `AT` module as `debug_AT` [here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/app.js#L16), which is why in the code snippet up there we say `debug_AT` instead of just `AT`. 
+The permissible values of `action` are predefined in [js/constants/AT.js](https://github.com/Sable/McLab-Web/blob/master/js/constants/AT.js): you will have to add new action types here if you're developing new features. We export the whole `AT` module as `debug_AT` [here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/app.js#L16), which is why in the code snippet up there we say `debug_AT` instead of just `AT`. 
 
 So it looks like we are firing an action that adds a new line to the Terminal. How do we know what the format of the data object should be? A quick code search for `AT.TERMINAL.ADD_NEW_LINE` reveals that the only store that consumes this action is [TerminalBufferStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/TerminalBufferStore.js), and by reading the code of the `__onDispatch` method or looking at the comment, we discover that the data object needs to have a `newLine` attribute, which is exactly what we have done up there. 
 
-When developing new features, you may find it convenient to have to ability to fire specific actions with the `debug_dispatcher`. 
+When developing new features, you may find it convenient to have to ability to fire specific actions with the `debug_dispatcher`.
+
+#### Feeding actions to stores
+
+The primary consumer of all these actions are different stores. Stores hold pieces of application state. For example, [ActiveSidePanelStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/ActiveSidePanelStore.js) holds the information about which side panel is currently open; [FortranCompileConfigStore](https://github.com/Sable/McLab-Web/blob/master/js/stores/FortranCompileConfigStore.js] stores the configuration for Fortran compilation. 
+
+Adding a new feature may require adding several new stores. Stores have no setter methods - you implement an `__onDispatch` method that is invoked whenever any action is fired, and the store state can only be updated inside this method. You create as many getter methods as you need. 
+
+Use [flux-utils](https://facebook.github.io/flux/docs/flux-utils.html) to create stores. [Store](https://facebook.github.io/flux/docs/flux-utils.html#store) is the base store class, and `ReduceStore` and `MapStores` are convenient subclasses for specific use cases. See [js/stores](https://github.com/Sable/McLab-Web/tree/master/js/stores) for the full diversity of stores currently implemented in McLab Web.
