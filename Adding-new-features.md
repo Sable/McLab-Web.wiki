@@ -43,7 +43,7 @@ Typically the render method of containers contain minimal logic - most of the co
 
 When you create a container, name it `somethingSomethingContainer` so that it's explicit.
 
-#### Other React components components
+#### Other React components 
 
 The non-container React components (aka **View components**) take the passed down props and finally render some HTML (or maybe not - there can be a pretty long chain of React components.) For example, the [FileExplorer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorer.react.js) gets its props from [FileExplorerContainer](https://github.com/Sable/McLab-Web/blob/master/js/FileExplorerContainer.react.js), and then rendered a bunch of HTML along with other React components like `FileTile` and `FolderTile`.
 
