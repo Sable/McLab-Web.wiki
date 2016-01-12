@@ -19,6 +19,12 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 [[Code-and-style-guideline]] provides some general comments and style guideline.
 
+#### Deployment
+
+If you're on the McGill network, you can view a live version on McLab Web at http://132.206.3.105/
+
+If you want to deploy the latest version on the live site, see [[how-to-deploy]].
+
 #### Getting help 
 
 Use the [issue tracker](https://github.com/Sable/McLab-Web/issues) to discuss bugs / feature proposals. For more informal questions, ask on the [gitter chat](https://gitter.im/Sable/McLab-Web) and mention one of the contributors (this is preferable to email.) 
