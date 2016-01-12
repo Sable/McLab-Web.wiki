@@ -23,7 +23,7 @@ Follow [these instructions](Setting-up-local-dev-environment) to set up your own
 
 If you're on the McGill network, you can view a live version on McLab Web at http://132.206.3.105/
 
-If you want to deploy the latest version on the live site, see [[how-to-deploy]].
+If you want to deploy the latest version on the live site, see [[deploying-mclab-web]]
 
 #### Getting help 
 
