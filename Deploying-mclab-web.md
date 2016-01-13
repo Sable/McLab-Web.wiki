@@ -35,6 +35,8 @@ As you can probably tell, the website is served to the world at the default port
 
 The server can be started/stopped/restarted using `sudo /etc/init.d/apache2 start|stop|restart`. The logs are visible at `var/log/apache2/`. If you don't have permission to the apache command or access the logs, either find someone else working on the project who has the proper permissions, or email the SOCS admin at `help@cs.mcgill.ca` and CC Prof Hendren.
 
+The McLab software (`Mc2For.jar` and `McLabCore.jar` as of writing this page) is put directly in `/home/sable/mclab-web-ui`. Once you create a `settings.py` file from `settings.py.example`, you have to edit the relevant path variables.
+
 #### Redeploying the site
 
 This git repository resides at `/home/sable/mclab-web-ui/mclab-web` and Django app runs there. Navigate into this directory and do a git pull. If there are new python dependencies, you can install them using `pip install -r requirements.txt` (as long as you have updated the `requirements.txt` file already; you can do this using `pip freeze > requirements.txt` from your dev environment). Then restart the apache server. 
