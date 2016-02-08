@@ -4,7 +4,7 @@ These instructions should work for Linux / OS X. If you're using windows you'll 
 
 First clone the repository. **IMPORTANT:** The repository contains the ace-build repository as a submodule, so you must clone with the recursive flag.
 
-    git clone --recursive https://github.com/deepanjanroy/mclab-web.git
+    git clone --recursive https://github.com/Sable/McLab-Web.git
 
 Now set up a virtualenv directory (If you don't have virtualenv, you will need to install that before doing this step. See https://virtualenv.readthedocs.org/en/latest/ for installation instructions.)
     
