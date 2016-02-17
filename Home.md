@@ -11,7 +11,7 @@ Deepanjan's COMP 400 report and slide deck should give you a decent overview:
 
 #### Developing McLab Web
 
-Follow [these instructions](Setting-up-local-dev-environment) to set up your own dev environment. [The testplan file](https://github.com/Sable/McLab-Web/blob/master/testplans.md) describes how to test if everything is working properly.
+Follow [[these instructions|Setting-up-local-dev-environment-for-Node]] to set up your own dev environment. [The testplan file](https://github.com/Sable/McLab-Web/blob/master/testplans.md) describes how to test if everything is working properly.
 
 [[React-Flux-Intro]] links to primers on React/Flux.
 
