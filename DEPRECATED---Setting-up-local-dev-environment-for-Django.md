@@ -1,3 +1,5 @@
+Note: we have moved from Django to Node; follow the instructions [[here|Setting-up-local-dev-environment-for-Node]] to get Node working. This page remains here for posterity.
+
 #### Setup
 
 These instructions should work for Linux / OS X. If you're using windows you'll have to make appropriate adaptations.
