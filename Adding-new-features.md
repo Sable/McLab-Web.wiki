@@ -51,7 +51,7 @@ The non-container React components (aka **View components**) take the passed dow
 
 [Here](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/js/actions/KindAnalysisActions.js#L50) is an example of how McLabWeb communicates with the server to get Kind Analysis results. AJAX communication code is all over the place in the current code base, but for new code we encourage you to put them in an Actions file. 
 
-On the server side, you will handle this request by implementing a view function in [views.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mcserver/views.py) and adding a url route in [urls.py](https://github.com/Sable/McLab-Web/blob/beccee903c6e323d0577cd862b7eb1c9ce3398be/mlweb/urls.py).
+On the server side, you will handle this request by adding a a route in [index.js](https://github.com/Sable/McLab-Web/blob/master/mcnode/app/route/index.js) and the implementation of this route in [the tools folder](https://github.com/Sable/McLab-Web/tree/master/mcnode/app/logic/tools).
 
 #### Note on side panels
 
