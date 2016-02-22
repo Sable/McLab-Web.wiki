@@ -15,7 +15,7 @@ We need to set up our config file: Copy the example settings file first:
 
     cp mcnode/config/config.example.js mcnode/config/config.js
 
-Make sure you have McLab Core and Mc2For somewhere on your computer (see https://github.com/Sable/mclab-core/wiki/Installation for McLab Core installation instructions. You can download the Mc2For jar from http://www.sable.mcgill.ca/mclab/projects/mc2for/ or the mc2for github repo.) Edit the newly created `config.js` file and edit the values of `MCLAB_CORE_JAR_PATH` and `MC2FOR_PATH` to point to the two jar files. Using absolute paths will save you a lot of headache. Do not use "~" for home directory.
+Make sure you have McLab Core and Mc2For somewhere on your computer (see https://github.com/Sable/mclab-core/wiki/Installation for McLab Core installation instructions. You can download the Mc2For jar from http://www.sable.mcgill.ca/mclab/projects/mc2for/ or the mc2for github repo.) Edit the newly created `config.js` file and edit the values of `MCLAB_CORE_JAR_PATH` and `MC2FOR_PATH` to point to the two jar files. Using absolute paths will save you a lot of headache. Do not use "~" for home directory. You will also need a Google API key for shortening links; you can ask Emil for his or generate one [here](https://console.developers.google.com/home/).
 
 We need to compile our JavaScript, because the JS code is written in JSX syntax and uses some ES6 features not yet supported natively by the browser.
 
