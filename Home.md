@@ -19,6 +19,8 @@ Follow [[these instructions|Setting-up-local-dev-environment-for-Node]] to set u
 
 [[Code-and-style-guideline]] provides some general comments and style guideline.
 
+[[API-Documentation]] describes how to view, edit, and build the API docs.
+
 #### Deployment
 
 If you're on the McGill network, you can view a live version on McLab Web at http://132.206.3.105/
